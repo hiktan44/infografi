@@ -178,7 +178,7 @@ const RepoAnalyzer: React.FC<RepoAnalyzerProps> = ({ onNavigate, history, onAddT
           Repo <span className="text-orange-500">Mimarı</span>.
         </h2>
         <p className="text-slate-400 text-lg md:text-xl font-light">
-          Gemini 3 Pro ile kod tabanınızı <span className="text-white font-bold italic">4K teknik haritalara</span> dönüştürün.
+          Gemini 4 Neon ile kod tabanınızı <span className="text-white font-bold italic">4K teknik haritalara</span> dönüştürün.
         </p>
       </div>
 
@@ -282,7 +282,7 @@ const RepoAnalyzer: React.FC<RepoAnalyzerProps> = ({ onNavigate, history, onAddT
 
                     <div className="mt-6 flex items-center justify-center gap-8 py-4 border-t border-white/5">
                          <div className="flex items-center gap-2 text-[10px] font-mono text-slate-500 uppercase tracking-widest font-black">
-                            <Cpu className="w-4 h-4 text-orange-500" /> GEMINI_3_PRO_ULTRA_HD
+                            <Cpu className="w-4 h-4 text-orange-500" /> GEMINI_4_NEON_ULTRA_HD
                          </div>
                          <div className="flex items-center gap-2 text-[10px] font-mono text-slate-500 uppercase tracking-widest font-black">
                             <Rocket className="w-4 h-4 text-orange-500" /> ARCH_MAPPING_VERIFIED

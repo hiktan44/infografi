@@ -152,7 +152,7 @@ const PresentationGenerator: React.FC = () => {
           Nano <span className="text-violet-500">Banana</span> Sunum.
         </h2>
         <p className="text-slate-400 text-lg md:text-xl font-light max-w-2xl mx-auto leading-relaxed">
-          Gemini 3 Flash ile araştırın, <span className="text-white font-bold italic">Gemini 3.1 Flash Image Preview</span> ile görselleştirin ve anında sunun.
+          Gemini 4 Neon ile araştırın, <span className="text-white font-bold italic">Nano Banana 2.1</span> ile görselleştirin ve anında sunun.
         </p>
       </div>
 
@@ -300,7 +300,7 @@ const PresentationGenerator: React.FC = () => {
                                                 <div className="rounded-2xl overflow-hidden border border-white/10 shadow-xl group/img relative">
                                                     <img src={`data:image/png;base64,${slideVisuals[idx]}`} alt="Slayt Görseli" className="w-full h-48 object-cover" />
                                                     <div className="absolute inset-0 bg-black/40 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center">
-                                                        <p className="text-[10px] text-white font-mono uppercase tracking-widest font-black">Gemini 3.1 Flash Image • {selectedTheme.name}</p>
+                                                        <p className="text-[10px] text-white font-mono uppercase tracking-widest font-black">Nano Banana 2.1 • {selectedTheme.name}</p>
                                                     </div>
                                                 </div>
                                             ) : (

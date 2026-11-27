@@ -12,7 +12,14 @@ export default defineConfig(({ mode }) => {
       plugins: [react()],
       define: {
         'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
-        'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
+        'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
+        'process.env.GEMINI_INFOGRAPHIC_MODEL': JSON.stringify(env.GEMINI_INFOGRAPHIC_MODEL || ''),
+        'process.env.GEMINI_SUNUM_MODEL': JSON.stringify(env.GEMINI_SUNUM_MODEL || ''),
+        'process.env.GEMINI_TEXT_MODEL': JSON.stringify(env.GEMINI_TEXT_MODEL || ''),
+        'process.env.GEMINI_FALLBACK_MODEL': JSON.stringify(env.GEMINI_FALLBACK_MODEL || ''),
+        'process.env.GEMINI_AUDIO_MODEL': JSON.stringify(env.GEMINI_AUDIO_MODEL || ''),
+        'process.env.GEMINI_IMAGE_MODEL': JSON.stringify(env.GEMINI_IMAGE_MODEL || ''),
+        'process.env.GEMINI_PRO_IMAGE_MODEL': JSON.stringify(env.GEMINI_PRO_IMAGE_MODEL || '')
       },
       resolve: {
         alias: {

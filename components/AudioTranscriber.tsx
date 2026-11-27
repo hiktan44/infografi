@@ -74,7 +74,7 @@ const AudioTranscriber: React.FC = () => {
           Ses<span className="text-emerald-500">Dökümü</span>.
         </h2>
         <p className="text-slate-400 text-lg md:text-xl font-light">
-          Gemini 3 Flash ile sesinizi anlık olarak <span className="text-white font-bold italic">profesyonel metne</span> dönüştürün.
+          Gemini 4 Hydrogen ile sesinizi anlık olarak <span className="text-white font-bold italic">profesyonel metne</span> dönüştürün.
         </p>
       </div>
 

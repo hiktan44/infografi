@@ -27,7 +27,7 @@ const Pricing: React.FC<PricingProps> = ({ onSelectPlan }) => {
       price: "₺500",
       period: "/ay",
       description: "Profesyonel içerik üreticileri için",
-      features: ["2K Ultra HD Çözünürlük", "Sınırsız Görsel", "Gemini 3 Pro Erişimi", "Dikey & Yatay Formatlar", "Öncelikli İşleme"],
+      features: ["2K Ultra HD Çözünürlük", "Sınırsız Görsel", "Gemini 4 Neon Erişimi", "Dikey & Yatay Formatlar", "Öncelikli İşleme"],
       icon: Zap,
       color: "border-orange-500 shadow-neon-orange",
       button: "Pro'ya Geç",

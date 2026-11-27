@@ -1,6 +1,6 @@
 {
   "name": "Link2Ink Stüdyo Pro",
-  "description": "Gemini 3 Pro destekli; Kod, Makale ve Videoları profesyonel infografiklere dönüştüren yapay zeka platformu.",
+  "description": "Gemini 4 Neon ve Nano Banana 2.1 destekli; Kod, Makale ve Videoları profesyonel infografiklere dönüştüren yapay zeka platformu.",
   "requestFramePermissions": [
     "microphone"
   ]
