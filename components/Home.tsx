@@ -18,7 +18,7 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
       <div className="text-center space-y-12 pt-12 animate-in fade-in duration-1000">
         <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-white/5 border border-white/20 text-xs font-mono text-white/80 mb-6 shadow-neon-white uppercase tracking-widest">
             <Sparkles className="w-4 h-4 text-orange-400" />
-            <span>Gemini 3 Pro Görsel Zeka</span>
+            <span>Gemini 4 Neon & Nano Banana 2.1</span>
         </div>
         
         <h1 className="text-6xl md:text-9xl font-black tracking-tight text-white font-sans leading-none mb-6">

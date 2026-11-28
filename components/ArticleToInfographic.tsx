@@ -36,7 +36,7 @@ const APP_DESCRIPTION_PRO = `
 LINK2INK STÜDYO: GELECEĞİN GÖRSEL ZEKA PLATFORMU
 
 GENEL BAKIŞ:
-Link2Ink, karmaşık dijital verileri saniyeler içinde 4K çözünürlüklü, okunabilir ve estetik infografiklere dönüştüren bir yapay zeka ekosistemidir. Google Gemini 3 Pro Elite modelleri ile güçlendirilmiştir.
+Link2Ink, karmaşık dijital verileri saniyeler içinde 4K çözünürlüklü, okunabilir ve estetik infografiklere dönüştüren bir yapay zeka ekosistemidir. Google Gemini 4 Neon ve Nano Banana 2.1 modelleri ile güçlendirilmiştir.
 
 TEMEL MODÜLLER:
 1. KOD AKIŞI (REPO ANALYZER):
@@ -49,13 +49,13 @@ TEMEL MODÜLLER:
    YouTube videolarının transkriptini ve içeriğini Google Search Grounding kullanarak bulur. Videoyu izlemeden tam bir eğitim posteri hazırlar.
 
 4. SES DÖKÜMÜ (VOICE-TO-TEXT):
-   Canlı ses kayıtlarını Gemini 3 Flash ile anında profesyonel metin dökümlerine çevirir.
+   Canlı ses kayıtlarını Gemini 4 Hydrogen ile anında profesyonel metin dökümlerine çevirir.
 
 TEKNİK AVANTAJLAR:
 - 4K Ultra HD Çözünürlük Desteği.
 - Çoklu Dil (Türkçe, İngilizce, Almanca, İspanyolca).
 - Mobil (9:16) ve Masaüstü (16:9) Format Seçenekleri.
-- Agentic Reasoning: Derin düşünme (Thinking Budget) ile hatasız analiz.
+- Agentic Reasoning: Derin düşünme (Thinking Level) ile hatasız analiz.
 `;
 
 const APP_DESCRIPTION_BEGINNER = `

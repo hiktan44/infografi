@@ -7,17 +7,17 @@ Link2Ink, karmaşık veri kaynaklarını (GitHub Repoları, Web Makaleleri, YouT
 
 Bu proje, Google'ın en yeni nesil **Gemini** modellerini hibrit bir yapıda (Multimodal Pipeline) kullanır.
 
-### 1. Metin Analizi & Akıl Yürütme (`gemini-3-pro-preview`)
+### 1. Metin Analizi & Akıl Yürütme (`gemini-4-neon`, yedek: `gemini-4-hydrogen`)
 Bu model, uygulamanın "Analitik Beyni" olarak çalışır.
 *   **Repo Analizi:** GitHub dosya ağacını (File Tree) tarar, mimari desenleri tanır ve teknik özet çıkarır.
 *   **VideoAnaliz (Hibrit):** Öncelikle **Video Transkriptini** ve doğrudan içeriği analiz etmeyi dener. Eğer erişilemezse, **Deep Grounding** moduna geçerek web üzerindeki verileri ve özetleri çapraz sorgular.
 *   **İçerik Damıtma:** Uzun makaleleri; başlık, kritik istatistikler ve aksiyon maddelerine dönüştürür.
-*   **Thinking Config:** Karmaşık kod yapılarında "düşünme bütçesi" kullanarak daha derinlemesine analiz yapar.
+*   **Thinking Config:** Karmaşık kod yapılarında `thinkingLevel` (`LOW` / `MEDIUM`) kullanarak daha derinlemesine analiz yapar.
 
-### 2. Görsel Üretim (`gemini-3-pro-image-preview`)
+### 2. Görsel Üretim (`gemini-nano-banana-2.1` / 4K Stüdyo: `gemini-3-pro-image`)
 Bu model, uygulamanın "Sanat Yönetmeni" olarak çalışır.
 *   **Tipografi Yeteneği:** Standart görsel modellerinin aksine, *okunabilir*, *doğru yazılmış* ve *yerleşimi düzgün* metinler içeren grafikler üretir.
-*   **Çözünürlük:** 2K (2048x2048) çözünürlükte net çıktılar sağlar.
+*   **Çözünürlük:** 1K/2K için `gemini-nano-banana-2.1`, 4K stüdyo çıktıları için `gemini-3-pro-image` kullanılır.
 *   **Format Esnekliği:** Kullanıcının seçimine göre `16:9` (Yatay/Masaüstü) veya `9:16` (Dikey/Hikaye) formatında çalışır.
 
 ---
@@ -31,10 +31,10 @@ Kodu okumadan anlamayı sağlayan modül.
 graph TD
     A[Kullanıcı: GitHub Repo URL] --> B[GitHub API (Tree Fetch)]
     B --> C{Veri İşleme}
-    C -->|Teknik Yapı| D[Gemini 3 Pro (Text)]
-    C -->|Görsel Kompozisyon| E[Gemini 3 Pro Image]
+    C -->|Teknik Yapı| D[Gemini 4 Neon (Text)]
+    C -->|Görsel Kompozisyon| E[Nano Banana 2.1 / Gemini 3 Pro Image]
     D --> F[Mimari Özet & Özellik Listesi]
-    E --> G[2K Mimari Diyagram / Ürün Posteri]
+    E --> G[2K/4K Mimari Diyagram / Ürün Posteri]
     F & G --> H[UI: Split View Sonuç]
 ```
 
@@ -44,11 +44,11 @@ Videoyu izlemeden görselleştiren modül.
 ```mermaid
 graph TD
     A[Video URL / ID] --> B[Regex Ayrıştırıcı]
-    B --> C[Gemini 3 Pro (Thinking)]
+    B --> C[Gemini 4 Neon (Thinking)]
     C -->|Tool Call| D[Google Search Grounding]
     D -->|Metadata, Snippets, Reviews| C
     C -->|Yapılandırılmış Veri| E[Prompt Mühendisliği]
-    E --> F[Gemini 3 Pro Image]
+    E --> F[Nano Banana 2.1 / Gemini 3 Pro Image]
     F --> G[İnfografik Poster]
 ```
 
@@ -57,11 +57,11 @@ Web içeriğini görselleştiren modül.
 
 ```mermaid
 graph TD
-    A[URL / Dosya / Metin] --> B[Gemini 3 Pro]
+    A[URL / Dosya / Metin] --> B[Gemini 4 Neon]
     B -->|Search Tool| C[Google Search (Güncel Veri)]
     B --> D[Veri Madenciliği (İstatistikler, Alıntılar)]
     D --> E[Görsel Tasarım Promptu]
-    E --> F[Gemini 3 Pro Image]
+    E --> F[Nano Banana 2.1 / Gemini 3 Pro Image]
     F --> G[Final İnfografik]
 ```
 

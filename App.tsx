@@ -237,7 +237,7 @@ const App: React.FC = () => {
       <footer className="py-12 mt-auto border-t border-white/5">
         <div className="max-w-6xl mx-auto text-center px-4 space-y-4">
           <p className="text-xs font-mono text-slate-500">
-            <span className="text-white">link</span>:<span className="text-orange-500">ink</span>$ Gemini 3 Pro Elite
+            <span className="text-white">link</span>:<span className="text-orange-500">ink</span>$ Gemini 4 Neon & Nano Banana 2.1
           </p>
         </div>
       </footer>
